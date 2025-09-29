@@ -1,0 +1,41 @@
+{
+    "mainPage": {
+        "title": ".page-header__title",
+        "week": ".page-nav > a",
+        "currentDate": ".page-nav__day_today > .page-nav__day-number",
+        "chosenDay": ".page-nav__day_chosen",
+        "movies": ".movie",
+        "moviePosters": ".movie__poster",
+        "moviesPosterImage": ".movie__poster-image",
+        "moviesTitle": ".movie__title",
+        "moviesDescription": ".movie__synopsis",
+        "moviesDuration": ".movie__data-duration",
+        "moviesOrigin": ".movie__data-origin",
+        "moviesSeance": ".movie-seances__hall",
+        "moviesTime": ".movie-seances__time",
+        "buttonTime": "acceptin-button-disabled"
+    },
+
+    "adminPage": {
+        "loginField": "[name='email']",
+        "passField": "[name='password']",
+        "button": ".login__button",
+        "sucessfulLogin": ".conf-steps"
+    },
+
+    "invalidPage": {
+        "body": "body"
+    },
+
+    "seatPage": {
+        "tableSeats": ".buying-scheme__wrapper",
+        "button": ".acceptin-button"
+    },
+
+    "confirmationPage": {
+        "title": ":nth-child(1) > .ticket__details",
+        "hall": ":nth-child(3) > .ticket__details",
+        "seance": ":nth-child(5) > .ticket__details",
+        "button": ".acceptin-button"
+    }
+}
