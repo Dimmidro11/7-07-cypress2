@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "cypress run",
-    "open": "cypress open"
+    "open": "cypress open",
+    "cloud": "npx cypress run --record --key 4f8fb11d-9994-4726-832d-7809779f78a7"
   },
   "keywords": [],
   "author": "Sergin Dmitry",
